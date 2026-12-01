@@ -325,3 +325,28 @@ ever advertised.
   as negative exact in the Phrase and Broad groups.
 - If the 200 g ASIN (B0G2Y1J457) is also advertised, keep it in its own campaign so the two
   pack sizes' results are not mixed together.
+
+---
+
+## 14. Combined negative keyword list (1 Dec)
+
+Three ad-group negative exports (144 rows, 135 unique) were merged into
+[`kudampuli-negative-keywords-final.csv`](kudampuli-negative-keywords-final.csv): **75 negatives,
+38 phrase + 37 exact**, in the same upload format.
+
+**14 negatives were removed because they block the product's own buyers:**
+
+| Removed | Type | What it was blocking |
+| --- | --- | --- |
+| kudampuli, kudam puli, kodam puli, kodampuli, kerala kudampuli, kudampuli kerala | exact | The core search terms. In the Exact ad group, a negative exact cancels the keyword itself |
+| kerala puli | exact | Ambiguous, and probably kudampuli intent. Watch it in the search-term report instead |
+| tamarind | phrase | Every "malabar tamarind" and "fish tamarind" search. `tamarind` stays as negative **exact** |
+| fish | phrase | "kudampuli for fish curry" and "fish tamarind". `fish` exact and the dry-fish exacts stay |
+| dry | phrase | "dry kudampuli". The dry-fish exacts stay |
+| seedless | phrase | "seedless kudampuli". The product is deseeded. Replaced by `seedless tamarind` exact |
+| spiceto | exact + phrase | Brand searches: the cheapest clicks with the highest conversion |
+| malabar chintapandu | exact | *Chintapandu* is Telugu for tamarind, so this is "Malabar tamarind" searched in Telugu |
+
+**48 negatives were removed because another negative already covers them.** Any exact or phrase
+negative that contains a phrase negative already in the list was dropped. For example,
+`powder` phrase already blocks `kudampuli powder`, `tamarind powder` and `garcinia powder`.
