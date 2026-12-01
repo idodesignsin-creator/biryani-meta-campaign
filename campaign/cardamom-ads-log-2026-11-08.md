@@ -271,3 +271,41 @@ campaign life (from 27 Oct): 53 targets, 18,680 impressions, 115 clicks, **₹1,
 - Everything else cost ₹689 for no orders.
 - Auto campaigns have no keywords; the seller can reuse this list as targeting only in a
   manual campaign. If a keyword is ever re-added, start with `elachi green 100` Exact at ₹7.
+
+## Snapshot 8 — Sponsored Brands `Brand | Card | M`, 24–30 Nov 2026 (7 days)
+
+Campaign budget ₹100/day (raised from ₹50). Ad group: 1 product, 44 keywords.
+**7,798 impr, 63 clicks (CTR 0.81%), CPC ₹9.00, ₹566.70, 8 purchases, ₹3,539.05 sales,
+ACOS 16%, ROAS 6.25, 240 detail page views. All 8 purchases new to brand.**
+Placement/audience: +25% bid on "clicked or added brand's product to cart" audience: 82
+impr, 21 clicks (CTR 25.6%), ₹180.19, CPC ₹8.58, 1 order ₹546.67.
+
+### Keywords with orders (all Exact)
+
+| Keyword | Bid | Impr | Clicks | Cost | Orders | Sales |
+| --- | --- | --- | --- | --- | --- | --- |
+| cardamom 100gm | ₹12 | 429 | 29 | ₹309.21 | 4 | ₹1,924.77 |
+| green cardamom 100g | ₹12 | 26 | 3 | ₹33.47 | 2 | ₹926.67 |
+| elakkai 100g | ₹8 | 37 | 3 | ₹8.15 | 2 | ₹854.28 |
+| premium elaichi | ₹12 | 22 | 2 | ₹22.41 | 1 | ₹284.76 |
+| cardamom kerala | ₹12 | 16 | 1 | ₹8.85 | 1 | ₹380.00 |
+
+Sales figures are ex-GST; ₹546.67 ≈ ₹574 (100g at ~₹559+), ₹380 ≈ ₹399 (50g), ₹284.76 ≈ ₹299.
+
+### Keywords with clicks and no orders
+cardamom 100g Exact (₹13; 17 clicks, ₹118.86); 8mm elaichi (3 clicks, ₹28.05);
+green cardamom 100 gm (2, ₹15.56); idukki cardamom (2, ₹13.45); 8mm cardamom (1, ₹15.89);
+elaichi green 100g (1); idukki elaichi (1); ilaichi green (paused, 2). Phrase keywords
+premium cardamom / premium elaichi (₹6): 4,356 and 1,635 impressions, 0 clicks.
+
+### Search terms (customer queries)
+elaichi 100gm (matched via cardamom 100gm Exact): 281 impr, 18 clicks, ₹188.64, 2 orders
+₹1,093.34. cardamom 100gm: 9 clicks, 1 order. cardamom green 100gm: 1 click, 1 order
+(₹546.67). elakkai 100g: 3 clicks, 2 orders (₹854.28, ₹2.72 CPC). 100gm green cardamom:
+2 clicks, 1 order ₹380. cardamom kerala: 1 click, 1 order ₹380. elaichi premium quality:
+2 clicks, 1 order ₹284.76. elaichi 100gm via cardamom 100g Exact: 15 clicks, ₹99.92, 0.
+
+- Negatives (50 rows) include `elaichi` and `cardamom` Negative exact and `choti` phrase.
+- This is the first cardamom campaign above break-even: ACOS 16% vs 10–15% break-even, and
+  every order is new-to-brand. 5 of 8 orders were at 50g/other sizes (₹380, ₹285) — check
+  which products the ad shows (it lists 1 product).
