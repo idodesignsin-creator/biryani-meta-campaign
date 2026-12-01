@@ -265,3 +265,63 @@ kodampuli kudam kodam gudam puli kodumpuli kodumbuli kodumpulli kudampully cooki
 - Not added: `200g`, which is the wrong size for this ASIN. Terms already indexed in the title
   or highlight were also left out: kudampuli, malabar, tamarind, fish, curry, smoked, kerala,
   for.
+
+---
+
+## 13. Manual Sponsored Products keywords — B0HKSXDW6S (1 Dec)
+
+One manual campaign advertising **only this ASIN**, ₹100/day, fixed bids ("Dynamic bids — down
+only"). The bids are a starting point, set against the account's own data: the earlier Kudampuli
+campaign converted at 8% on ₹8.63 clicks. At ₹279, confirm the affordable CPC once COGS is known
+(the method is in `sp-optimisation-plan.md`).
+
+### Ad group 1 — Exact (core intent), bid ₹9
+```
+kudampuli
+kudam puli
+kodampuli
+kodam puli
+gudam puli
+kodumpuli
+malabar tamarind
+fish tamarind
+kuttanadan kudampuli
+kudampuli for fish curry
+smoked kudampuli
+kudampuli kerala
+```
+
+### Ad group 2 — Phrase (variants), bid ₹6
+```
+kudampuli
+kudam puli
+malabar tamarind
+kodampuli
+fish curry tamarind
+```
+
+### Ad group 3 — Broad (discovery), bid ₹4
+```
+kerala fish curry souring
+kudampuli smoked dried
+malabar tamarind dried
+```
+
+### Negatives — campaign level
+Negative phrase: `capsule` `capsules` `tablet` `tablets` `extract` `weight loss` `supplement`
+`powder` `kokum`
+Negative exact: `garcinia cambogia` `tamarind` `imli` `seedless tamarind` `tamarind paste`
+
+The garcinia and weight-loss negatives keep out supplement shoppers, who click but do not buy
+dried rinds. The `tamarind` and `imli` negatives keep out regular-tamarind buyers, while
+"malabar tamarind" and "fish tamarind" still match. Drop `powder` if a kudampuli powder SKU is
+ever advertised.
+
+### Rules for weeks 1–2
+- If a keyword gets **15 clicks with no sale**, halve its bid. At **25 clicks** with no sale,
+  pause it.
+- If a keyword converts at **ACOS under 40%**, raise its bid by ₹1–2.
+- Every week, move auto-campaign search terms that produced a sale into Exact, and add them
+  as negative exact in the Phrase and Broad groups.
+- If the 200 g ASIN (B0G2Y1J457) is also advertised, keep it in its own campaign so the two
+  pack sizes' results are not mixed together.
