@@ -245,3 +245,23 @@ and pack all say Kuttanad / Alappuzha. Change it to `Kuttanad, Alappuzha, Kerala
 
 **Cultivation Method Claim = "No Pesticides".** This is a claim that has to be substantiated.
 Keep it only with supplier or test evidence; otherwise leave the field blank.
+
+---
+
+## 12. Final backend keywords — revised with real search terms (1 Dec)
+
+The user supplied search terms buyers actually typed. New spellings among them: `kodam puli`,
+`gudam puli`, `kodumbuli`, `kodumpulli`, plus `cooking` and `traditional`.
+
+**Final — 246 / 250 bytes, no word shared with the live title or highlight, no repeats:**
+```
+kodampuli kudam kodam gudam puli kodumpuli kodumbuli kodumpulli kudampully cooking traditional gambooge cambodge garcinia cambogia gummi gutta brindle berry souring agent sour vevichathu mulakittathu alleppey seafood prawn chemmeen mathi karimeen
+```
+
+- `puli` appears once. Amazon matches words in any order, so a single `puli` covers
+  `kudam puli`, `kodam puli` and `gudam puli`.
+- Removed to make room: `ingredient`, `dry`, `brindleberry` (`brindle berry` stays), `kottayam`,
+  `gamboge` (`gambooge` stays), `sardine` (`mathi` stays).
+- Not added: `200g`, which is the wrong size for this ASIN. Terms already indexed in the title
+  or highlight were also left out: kudampuli, malabar, tamarind, fish, curry, smoked, kerala,
+  for.
